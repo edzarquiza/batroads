@@ -1,0 +1,18 @@
+# Documented defaults per road class (CLAUDE.md: missing maxspeed or lanes).
+# Phase 0 skeleton. NO VALUES YET.
+#
+# Values are decided in Phase 1 from a cited source (law, DPWH standard or
+# SUMO/OSM convention), logged in docs/DECISIONS.md, and every use is stored
+# with provenance "default". Do not guess numbers here.
+#
+# Shape (for Phase 1):
+#   highway_class:
+#     maxspeed_kmh: <number>
+#     lanes: <int>
+#     source: "<citation>"
+#
+# Signals: every signal timing is provenance "default" (decision of 2026-12-17),
+# even where OSM records the signal itself.
+
+version: 0
+classes: {}

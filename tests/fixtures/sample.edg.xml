@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEST FIXTURE ONLY (see sample.nod.xml).
+     AB and CD are two-way, BC is one-way B->C, DA is one-way D->A.
+     So a trip A->D must go A->B->C->D (3 edges): the direct DA edge only runs D->A. -->
+<edges>
+    <edge id="AB" from="A" to="B" numLanes="1" speed="13.89"/>
+    <edge id="BA" from="B" to="A" numLanes="1" speed="13.89"/>
+    <edge id="BC" from="B" to="C" numLanes="1" speed="13.89"/>
+    <edge id="CD" from="C" to="D" numLanes="1" speed="13.89"/>
+    <edge id="DC" from="D" to="C" numLanes="1" speed="13.89"/>
+    <edge id="DA" from="D" to="A" numLanes="1" speed="13.89"/>
+</edges>

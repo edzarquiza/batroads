@@ -1,0 +1,37 @@
+[project]
+name = "batroads"
+version = "0.1.0"
+description = "BATROADS: traffic simulation on the real road network of Batangas City"
+requires-python = "==3.12.*"
+dependencies = [
+    "eclipse-sumo==1.29.0",
+    "geopandas==1.2.1",
+    "libsumo==1.29.0",
+    "networkx==3.7",
+    "osmium==4.4.0",
+    "pydantic==2.14.4",
+    "pyproj==3.8.0",
+    "pyyaml==6.0.5",
+    "shapely==2.2.0",
+    "traci==1.29.0",
+    "typer==0.29.4",
+]
+
+[project.scripts]
+batroads = "pipeline.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
+
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

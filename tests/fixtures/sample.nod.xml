@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEST FIXTURE ONLY. A made-up 500 m square used to prove the SUMO tools run.
+     It is NOT map data and has nothing to do with Batangas City. -->
+<nodes>
+    <node id="A" x="0"   y="0"/>
+    <node id="B" x="500" y="0"/>
+    <node id="C" x="500" y="500"/>
+    <node id="D" x="0"   y="500"/>
+</nodes>
